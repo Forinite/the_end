@@ -1,0 +1,4 @@
+# Copy to local.properties (git-ignored) for local builds. CI uses repository secrets instead.
+sdk.dir=/path/to/Android/sdk
+SUPABASE_URL=
+SUPABASE_ANON_KEY=

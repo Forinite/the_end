@@ -1,0 +1,7 @@
+# Python 3.11+ on Windows 10/11
+customtkinter>=5.2.2
+supabase>=2.10,<3
+keyring>=25.0
+pystray>=0.19.5
+Pillow>=10.0
+python-dotenv>=1.0
